@@ -82,10 +82,10 @@ uv run uvicorn scaffold_ai.main:app --reload --port 8001
 **Frontend** (`apps/web/.env.local`):
 ```
 VITE_AWS_REGION=us-east-1
-VITE_USER_POOL_ID=us-east-1_ouXZdiLOe
-VITE_USER_POOL_CLIENT_ID=7bih9lmkfsq36r5lm77dradjf9
-VITE_IDENTITY_POOL_ID=us-east-1:867b384b-8300-48fb-ad2b-98186cd29206
-VITE_WORKFLOW_ARN=arn:aws:states:us-east-1:831729228662:stateMachine:ScaffoldAI-Workflow
+VITE_USER_POOL_ID=<YOUR_USER_POOL_ID>
+VITE_USER_POOL_CLIENT_ID=<YOUR_USER_POOL_CLIENT_ID>
+VITE_IDENTITY_POOL_ID=<YOUR_IDENTITY_POOL_ID>
+VITE_WORKFLOW_ARN=arn:aws:states:us-east-1:<YOUR_ACCOUNT_ID>:stateMachine:ScaffoldAI-Workflow
 VITE_GET_EXECUTION_FN=scaffold-ai-get_execution
 ```
 
